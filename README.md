@@ -11,6 +11,11 @@ Standalone examples for learning modern C++ fundamentals. Each program has its o
 | [03: Loops](lessons/03-loops.cpp) | `for`, counters, running totals, averages |
 | [04: Functions](lessons/04-functions.cpp) | parameters, return values, reusable calculations |
 | [05: Vectors](lessons/05-vectors.cpp) | `std::vector`, traversal, simple statistics |
+| [06: Strings](lessons/06-strings.cpp) | `std::string`, line input, character and word counting |
+| [07: References](lessons/07-references.cpp) | reference parameters and output values |
+| [08: Classes](lessons/08-classes.cpp) | constructors, private data, public methods |
+| [09: Search and sort](lessons/09-search-and-sort.cpp) | `std::find`, `std::sort`, iterators |
+| [10: File I/O](lessons/10-file-io.cpp) | `std::ifstream`, `std::ofstream`, line-by-line reading |
 
 ## Compile and run
 
