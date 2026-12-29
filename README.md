@@ -29,3 +29,16 @@ g++ -std=c++17 -Wall -Wextra -pedantic lessons/01-input-and-variables.cpp -o les
 On Windows, run the result as `lesson.exe`. Change the source path and output name to compile another lesson.
 
 Each source file ends with a practice prompt. Try the task before comparing approaches with classmates.
+
+## Archived practice programs
+
+The folders below contain earlier standalone practice files added from a local archive. They are kept in their original topic folders and filenames; each source file can be compiled independently.
+
+- Root-level files: basic input/output, arithmetic, conditionals, loops, and functions
+- `Arrays/`: array declarations and initialization
+- `Patterns/`: number, letter, and star-printing exercises
+- `Recursion/`: recursive functions and base cases
+- `SortingInC++/`: sorting practice
+- `Strings/`: string input and manipulation
+
+Compiled `.exe` files were not added; compile the `.cpp` source files with a C++ compiler.
